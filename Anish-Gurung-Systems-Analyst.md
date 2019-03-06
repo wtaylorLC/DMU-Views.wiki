@@ -1,0 +1,1 @@
+I am one of the three systems analyst within the group. I will be responsible for system modelling for the film review website. I will also be creating diagrams for the system which the developers will be able to follow and input 
