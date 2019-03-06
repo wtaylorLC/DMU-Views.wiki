@@ -1,0 +1,5 @@
+I will be responsible for creating the Movie website page to include User ratings. This will allow Admin user to upload movies to the database and update them as required and allow all other user (Reviewer) to browse Movies that has been released and future movies that are coming up. We have come up with an ERD diagram as a team to get the full picture of the data that needs to be captured on the system and to help us to identify the properties for each class required to design the system. 
+
+So far, I have created a Movie and Genre Class and I have also added a database to the project folder to include all the required tables identified in the ERD diagram as well as a stored procedure that can I will be using in the future to insert Movie information into the database. All of which can be found in my branch on the GitHub repository.
+
+The second part that I will be responsible for is to create a Review page where users can express their opinion by leaving comments on any movie as they wish and to allow Administrator to block user or delete comments as required.
